@@ -1,29 +1,29 @@
 # bs-battlelog-coaching
 
-Registro de partidas de Brawl Stars Competitivo y fuente oficial del coach de drafteo del trío Angel, Alejandro y Sergio.
+Match log for Brawl Stars Ranked and the source of truth for the draft coach of the trio Angel, Alejandro and Sergio.
 
-## Estructura
+## Structure
 
-- `skill/SKILL.md` — versión oficial de la skill `coach-brawl-stars` (instrucciones del coach + roster).
-- `partidas/AAAA-MM.md` — una entrada por partida, agrupadas por mes.
-- `capturas/` — screenshots de las estadísticas finales, nombrados `AAAA-MM-DD_HHMM.png`.
-- `lecciones.md` — lecciones resumidas a partir de las partidas; se copian a la skill con "actualiza la skill".
+- `skill/SKILL.md` — official version of the `coach-brawl-stars` skill (coach instructions + roster).
+- `matches/YYYY-MM.md` — one entry per match, grouped by month.
+- `screenshots/` — end-of-match stats screenshots, named `YYYY-MM-DD_HHMM.png`.
+- `lessons.md` — lessons summarized from the matches; copied into the skill on "actualiza la skill".
 
-## Flujo
+## Flow
 
-1. Al terminar una partida se manda el screenshot de estadísticas finales → se anota en la memoria de Claude (funciona en cualquier chat, incluso por voz).
-2. Justo después de cada partida (y también con "respalda las partidas") las entradas pendientes de la memoria se pasan a `partidas/` (y las capturas a `capturas/` si están disponibles como archivo).
-3. Con "actualiza la skill" se resumen las lecciones en `lecciones.md` y en `skill/SKILL.md`, y se refresca el roster desde Brawlify.
+1. After a match, the end-of-match stats screenshot is sent → the match is logged in Claude's memory (works in any chat, including voice).
+2. Right after each match (and also on "respalda las partidas") pending entries are pushed to `matches/` (and screenshots to `screenshots/` when available as files).
+3. On "actualiza la skill" lessons are summarized into `lessons.md` and `skill/SKILL.md`, and the roster is refreshed from Brawlify.
 
-## Formato de una entrada
+## Entry format
 
 ```markdown
-### 2026-12-02 23:50 — Victoria — Atrapagemas / Hard Rock Mine
-- Baneos: Kenji, Gray, Lou, Melodie, Mandy, Byron
-- Nosotros: Angel (Gene), Alejandro (Griff), Sergio (Tara)
-- Rivales: Piper, Emz, Gale
+### 2026-12-02 23:50 — Win — Gem Grab / Hard Rock Mine
+- Bans: Kenji, Gray, Lou, Melodie, Mandy, Byron
+- Us: Angel (Gene), Alejandro (Griff), Sergio (Tara)
+- Opponents: Piper, Emz, Gale
 - Star Player: Angel (Gene)
-- Datos: Angel 8 kills / 2 muertes; Sergio 31k daño
-- Lección: abrir con Tara funcionó contra trío de control.
-- Captura: capturas/2026-12-02_2350.png
+- Stats: Angel 8 kills / 2 deaths; Sergio 31k damage
+- Lesson: opening with Tara worked against a control comp.
+- Screenshot: screenshots/2026-12-02_2350.png
 ```

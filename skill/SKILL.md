@@ -61,38 +61,38 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 ### Dónde vive la información
 - **Memoria** (`/areas/brawl-stars-partidas.md`): registro rápido; funciona en cualquier chat, incluso por voz.
 - **GitHub, copia oficial**: repositorio `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching).
-  - `partidas/AAAA-MM.md`: una entrada por partida.
-  - `capturas/AAAA-MM-DD_HHMM.png`: screenshots.
-  - `lecciones.md`: lecciones resumidas.
+  - `matches/YYYY-MM.md`: una entrada por partida.
+  - `screenshots/YYYY-MM-DD_HHMM.png`: screenshots.
+  - `lessons.md`: lecciones resumidas.
   - `skill/SKILL.md`: versión oficial de esta skill.
 
 ### Respaldo en GitHub (automático; también con "respalda las partidas")
 1. Lee las pendientes de la memoria.
-2. Agrégalas a `partidas/AAAA-MM.md` del repo; si la imagen está disponible como archivo en la sesión, súbela a `capturas/`.
+2. Agrégalas a `matches/YYYY-MM.md` del repo; si la imagen está disponible como archivo en la sesión, súbela a `screenshots/`.
 3. Haz commit y push a `main`.
 4. Ya en GitHub, en la memoria reemplaza las pendientes por una línea "Respaldadas hasta <fecha>", para que no crezca.
 5. Si en este chat no hay acceso a GitHub o el push falla, no insistas ni interrumpas: las pendientes siguen en la memoria y se reintentan solas en la próxima partida o al empezar la próxima sesión.
 
 ### "Actualiza la skill"
-1. Resume las lecciones de `partidas/` en `lecciones.md` y en la sección de abajo.
+1. Resume las lecciones de `matches/` en `lessons.md` y en la sección de abajo.
 2. Refresca el Roster desde Brawlify (brawlify.com/player/TAG y brawlify.com/player/TAG/brawlers).
 3. Guarda el resultado en `skill/SKILL.md` del repo.
 4. Propón la skill actualizada al usuario para que la guarde.
 
 ### Al empezar una sesión
 - Si hay pendientes en memoria y hay acceso a GitHub, respáldalas primero sin preguntar.
-- Lee `lecciones.md` del repo, y aplica esas lecciones (p. ej. picks que les fallan en cierto mapa).
+- Lee `lessons.md` del repo, y aplica esas lecciones (p. ej. picks que les fallan en cierto mapa).
 
-### Formato de una entrada
+### Formato de una entrada (en inglés en el repo)
 ```
-### 2026-12-02 23:50 — Victoria — Atrapagemas / Hard Rock Mine
-- Baneos: ...
-- Nosotros: Angel (Gene), Alejandro (Griff), Sergio (Tara)
-- Rivales: ...
+### 2026-12-02 23:50 — Win — Gem Grab / Hard Rock Mine
+- Bans: ...
+- Us: Angel (Gene), Alejandro (Griff), Sergio (Tara)
+- Opponents: ...
 - Star Player: ...
-- Datos: kills, muertes y daño visibles en el screenshot
-- Lección: en palabras del usuario
-- Captura: capturas/2026-12-02_2350.png
+- Stats: kills, deaths and damage visible in the screenshot
+- Lesson: in the user's words (may stay in Spanish)
+- Screenshot: screenshots/2026-12-02_2350.png
 ```
 
 ## Lecciones aprendidas
