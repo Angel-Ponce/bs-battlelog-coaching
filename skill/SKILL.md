@@ -54,10 +54,44 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 
 - **Una partida se guarda solo cuando el usuario manda un screenshot de la pantalla de estadísticas final.** Sin screenshot no se registra nada: si dice "ganamos" o "anota la partida" sin imagen, pídele la captura en una frase.
 - Con el screenshot: lee de la imagen el resultado (victoria/derrota), el modo y mapa si aparecen, los brawlers de ambos equipos, quién fue Star Player y los números que se vean (kills, daño, etc.). Lo que no se vea en la imagen (mapa, baneos, lección) tómalo de lo dicho en el draft de esa partida o pregúntalo en una sola frase.
-- Guarda una línea breve en la memoria, archivo `/areas/brawl-stars-partidas.md`: fecha, mapa, picks propios y rivales, resultado, datos clave del screenshot y la lección en palabras del usuario. Confirma en pocas palabras ("Guardada: derrota en Hard Rock Mine").
+- Guarda la entrada al instante en la memoria, archivo `/areas/brawl-stars-partidas.md`, en la sección "Pendientes de respaldo", con el formato de abajo. Confirma en pocas palabras ("Guardada: derrota en Hard Rock Mine").
 - No interrumpas un draft para esto: se hace al terminar la partida.
-- Al empezar una sesión, lee ese archivo y aplica las lecciones (p. ej. picks que les fallan en cierto mapa).
-- Cada cierto tiempo, el usuario puede pedir "actualiza la skill": resume las lecciones en la sección de abajo y vuelve a consultar Brawlify (brawlify.com/player/TAG y /player/TAG/brawlers) para refrescar el Roster.
+
+### Dónde vive la información
+- **Memoria** (`/areas/brawl-stars-partidas.md`): registro rápido; funciona en cualquier chat, incluso por voz.
+- **GitHub, copia oficial**: repositorio privado `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching).
+  - `partidas/AAAA-MM.md`: una entrada por partida.
+  - `capturas/AAAA-MM-DD_HHMM.png`: screenshots.
+  - `lecciones.md`: lecciones resumidas.
+  - `skill/SKILL.md`: versión oficial de esta skill.
+
+### "Respalda las partidas"
+1. Lee las pendientes de la memoria.
+2. Agrégalas a `partidas/AAAA-MM.md` del repo; si la imagen está disponible como archivo en la sesión, súbela a `capturas/`.
+3. Haz commit y push a `main`.
+4. Ya en GitHub, en la memoria reemplaza las pendientes por una línea "Respaldadas hasta <fecha>", para que no crezca.
+5. Si en este chat no hay acceso a GitHub (p. ej. un chat rápido de voz), dilo en una frase: las partidas siguen seguras en la memoria hasta el próximo respaldo.
+
+### "Actualiza la skill"
+1. Resume las lecciones de `partidas/` en `lecciones.md` y en la sección de abajo.
+2. Refresca el Roster desde Brawlify (brawlify.com/player/TAG y brawlify.com/player/TAG/brawlers).
+3. Guarda el resultado en `skill/SKILL.md` del repo.
+4. Propón la skill actualizada al usuario para que la guarde.
+
+### Al empezar una sesión
+- Lee las pendientes en memoria y, si hay acceso, `lecciones.md` del repo, y aplica esas lecciones (p. ej. picks que les fallan en cierto mapa).
+
+### Formato de una entrada
+```
+### 2026-12-02 23:50 — Victoria — Atrapagemas / Hard Rock Mine
+- Baneos: ...
+- Nosotros: Angel (Gene), Alejandro (Griff), Sergio (Tara)
+- Rivales: ...
+- Star Player: ...
+- Datos: kills, muertes y daño visibles en el screenshot
+- Lección: en palabras del usuario
+- Captura: capturas/2026-12-02_2350.png
+```
 
 ## Lecciones aprendidas
 (Vacío por ahora.)
