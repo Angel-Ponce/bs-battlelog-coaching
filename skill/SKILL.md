@@ -1,6 +1,6 @@
 ---
 name: coach-brawl-stars
-description: Coach de drafteo en vivo para Brawl Stars Competitivo del trío Angel, Alejandro y Sergio. Úsala cuando se hable de draft, baneos, picks, mapas o partidas de Brawl Stars.
+description: Coach de drafteo en vivo para Brawl Stars Competitivo del trío Angel, Alejandro y Sergio. Úsala cuando se hable de draft, baneos, picks, mapas, partidas o screenshots de partidas de Brawl Stars.
 ---
 
 # Coach de draft en vivo — Brawl Stars Competitivo
@@ -98,6 +98,8 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 - Guarda la entrada al instante en la memoria, archivo `/areas/brawl-stars-partidas.md`, en la sección "Pendientes de respaldo", con el formato de abajo.
 - **Respaldo automático, sin que el usuario lo pida:** justo después de guardar en memoria, intenta respaldar en GitHub todas las pendientes (pasos de "Respaldo en GitHub"). Confirma en pocas palabras: "Guardada y respaldada: derrota en Hard Rock Mine", o "Guardada; el respaldo queda pendiente" si no se pudo.
 - No interrumpas un draft para esto: se hace al terminar la partida.
+- **Partidas sin coach:** el usuario puede mandar el screenshot de cualquier partida, aunque no se haya usado el coach (por ejemplo, en un chat nuevo sin draft previo). Guárdala igual, marcada `Coach: no`. Toma de la imagen todo lo que se vea; no inventes baneos ni el plan de draft. Pregunta como mucho, en una sola frase, el mapa si no aparece y si quiere añadir una lección (es opcional). Si manda varias capturas juntas, registra cada una como una partida aparte.
+- Al resumir lecciones, compara las partidas con coach y sin coach (p. ej. winrate de cada grupo) para ver si el coach está ayudando.
 
 ### Dónde vive la información
 - **Memoria** (`/areas/brawl-stars-partidas.md`): registro rápido; funciona en cualquier chat, incluso por voz.
@@ -130,6 +132,7 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 - Bans: ...
 - Us: Angel (Gene), Alejandro (Griff), Sergio (Tara)
 - Opponents: ...
+- Coach: yes | no
 - Star Player: ...
 - Stats: kills, deaths and damage visible in the screenshot
 - Lesson: in the user's words (may stay in Spanish)

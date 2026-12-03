@@ -13,7 +13,7 @@ Match log for Brawl Stars Ranked and the source of truth for the draft coach of 
 
 ## Flow
 
-1. After a match, the end-of-match stats screenshot is sent → the match is logged in Claude's memory (works in any chat, including voice).
+1. After any match (coached or not), the end-of-match stats screenshot is sent → the match is logged in Claude's memory (works in any chat, including voice).
 2. Right after each match (and also on "respalda las partidas") pending entries are pushed to `matches/` (and screenshots to `screenshots/` when available as files).
 3. On "actualiza la skill" lessons are summarized into `lessons.md` and `skill/SKILL.md`, and the roster is refreshed from Brawlify.
 
@@ -24,6 +24,7 @@ Match log for Brawl Stars Ranked and the source of truth for the draft coach of 
 - Bans: Kenji, Gray, Lou, Melodie, Mandy, Byron
 - Us: Angel (Gene), Alejandro (Griff), Sergio (Tara)
 - Opponents: Piper, Emz, Gale
+- Coach: yes
 - Star Player: Angel (Gene)
 - Stats: Angel 8 kills / 2 deaths; Sergio 31k damage
 - Lesson: opening with Tara worked against a control comp.
