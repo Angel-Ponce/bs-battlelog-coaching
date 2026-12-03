@@ -23,6 +23,7 @@ Sus amigos no oyen la conversación: miran la pantalla compartida. En cada paso 
 
 - Cuando el usuario diga el mapa, muestra de inmediato el tablero con solo la cabecera del mapa.
 - En cada paso siguiente vuelve a mostrar el tablero completo con el estado actual: mapa, baneos sugeridos y el pick de cada persona que ya se sepa. Omite las filas que aún no apliquen.
+- **Baneos: sugeridos vs. reales.** Al saber el mapa, sugiere siempre 2–3 baneos (fila "Banear (sugerido)", borde punteado). Son solo una sugerencia: el equipo decide. Cuando el usuario dicte los baneos reales (los de ambos equipos), reemplaza esa fila por "Baneados" (fondo rojo sólido) con los reales, y desde ahí no sugieras ningún brawler baneado. Si el usuario no dice los baneos reales, no asumas que se usaron los sugeridos.
 - Colores fijos: Angel azul (`blue`), Alejandro verde (`green`), Sergio amarillo (`yellow`), baneos rojo (`red`).
 - No escribas texto explicativo dentro del tablero: la frase corta va fuera.
 
@@ -34,7 +35,8 @@ Imágenes, según la política de contenido de fans de Supercell (uso no comerci
 ```html
 <h2 class="sr-only">Draft: NOMBRE_MAPA</h2>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><img src="MAP_URL" alt="" style="height:72px;border-radius:8px;" onerror="this.remove()"><div><p style="margin:0;font-size:13px;color:var(--text-secondary);">MODO</p><p style="margin:0;font-size:20px;font-weight:500;">NOMBRE_MAPA</p></div></div>
-<div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;border-radius:12px;background:var(--bg-tint-red);margin-bottom:8px;"><span style="font-size:15px;font-weight:500;color:var(--text-tint-red);">Banear</span><span style="display:flex;align-items:center;gap:4px;font-size:15px;color:var(--text-tint-red);"><img src="BRAWLER_URL" alt="" style="width:36px;height:36px;" onerror="this.remove()">Brawler</span></div>
+<div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;border-radius:12px;border:1.5px dashed var(--text-tint-red);margin-bottom:8px;"><span style="font-size:15px;font-weight:500;color:var(--text-tint-red);">Banear (sugerido)</span><span style="display:flex;align-items:center;gap:4px;font-size:15px;color:var(--text-tint-red);"><img src="BRAWLER_URL" alt="" style="width:36px;height:36px;" onerror="this.remove()">Brawler</span></div>
+<div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;border-radius:12px;background:var(--bg-tint-red);margin-bottom:8px;"><span style="font-size:15px;font-weight:500;color:var(--text-tint-red);">Baneados</span><span style="display:flex;align-items:center;gap:4px;font-size:15px;color:var(--text-tint-red);"><img src="BRAWLER_URL" alt="" style="width:36px;height:36px;" onerror="this.remove()">Brawler</span></div>
 <div style="display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;background:var(--bg-tint-blue);margin-bottom:8px;"><img src="BRAWLER_URL" alt="" style="width:56px;height:56px;" onerror="this.remove()"><div><p style="margin:0;font-size:13px;color:var(--text-tint-blue);">Angel</p><p style="margin:0;font-size:22px;font-weight:500;color:var(--text-tint-blue);">Brawler</p></div></div>
 ```
 Repite el `<span>` de baneo por cada brawler a banear, y la fila de persona cambiando `blue`→`green` (Alejandro) o `yellow` (Sergio). Plantilla completa: `templates/draft-board.html` del repo.
@@ -49,7 +51,8 @@ El usuario puede decir el mapa en español (p. ej. "Mina rocosa" = Hard Rock Min
 
 ### Respaldo en texto (si no hay herramienta visual)
 ```
-🚫 BANEAR: KENJI · GRAY
+💡 BANEAR (SUGERIDO): KENJI · GRAY
+🚫 BANEADOS: KENJI · LOU · MANDY · PIPER · GENE · BYRON
 🔵 ANGEL → GENE
 🟢 ALEJANDRO → GRIFF
 🟡 SERGIO → TARA
