@@ -60,7 +60,7 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 
 ### Dónde vive la información
 - **Memoria** (`/areas/brawl-stars-partidas.md`): registro rápido; funciona en cualquier chat, incluso por voz.
-- **GitHub, copia oficial**: repositorio `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching).
+- **GitHub, copia oficial**: repositorio `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching). Todo en el repo (carpetas, archivos, README y entradas) va en inglés.
   - `matches/YYYY-MM.md`: una entrada por partida.
   - `screenshots/YYYY-MM-DD_HHMM.png`: screenshots.
   - `lessons.md`: lecciones resumidas.
