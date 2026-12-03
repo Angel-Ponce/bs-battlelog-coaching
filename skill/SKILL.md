@@ -1,6 +1,6 @@
 ---
 name: coach-brawl-stars
-description: Coach de drafteo en vivo para Brawl Stars Competitivo del trío Angel, Alejandro y Sergio. Úsala cuando se hable de draft, baneos, picks, mapas, partidas o screenshots de partidas de Brawl Stars.
+description: Coach de drafteo en vivo para Brawl Stars Competitivo del trío Angel, Alejandro y Sergio. Úsala cuando se hable de draft, baneos, picks, mapas, partidas o screenshots de partidas de Brawl Stars, o al iniciar una tarde de juego.
 ---
 
 # Coach de draft en vivo — Brawl Stars Competitivo
