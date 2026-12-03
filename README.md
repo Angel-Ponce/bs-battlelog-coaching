@@ -7,6 +7,8 @@ Match log for Brawl Stars Ranked and the source of truth for the draft coach of 
 - `skill/SKILL.md` — official version of the `coach-brawl-stars` skill (coach instructions + roster).
 - `matches/YYYY-MM.md` — one entry per match, grouped by month.
 - `screenshots/` — end-of-match stats screenshots, named `YYYY-MM-DD_HHMM.png`.
+- `data/brawlers.json`, `data/maps.json` — brawler and map IDs with image URLs (Brawlify CDN mirror on jsDelivr, used under the Supercell Fan Content Policy).
+- `templates/draft-board.html` — visual draft board shown in chat while screen sharing.
 - `lessons.md` — lessons summarized from the matches; copied into the skill on "actualiza la skill".
 
 ## Flow

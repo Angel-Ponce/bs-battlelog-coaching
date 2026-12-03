@@ -1,0 +1,382 @@
+{
+  "Hard Rock Mine": {
+    "id": "15000007",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000007.png"
+  },
+  "Crystal Arcade": {
+    "id": "15000008",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000008.png"
+  },
+  "Gem Fort": {
+    "id": "15000010",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000010.png"
+  },
+  "Rustic Arcade": {
+    "id": "15000343",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000343.png"
+  },
+  "Bottom Two": {
+    "id": "15001274",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001274.png"
+  },
+  "Emotional Detachment": {
+    "id": "15001387",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001387.png"
+  },
+  "Don't Leaf Me": {
+    "id": "15001388",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001388.png"
+  },
+  "Ravenous Rapids": {
+    "id": "15001389",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001389.png"
+  },
+  "Undermine": {
+    "id": "15000011",
+    "mode": "Gem Grab",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000011.png"
+  },
+  "Kaboom Canyon": {
+    "id": "15000018",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000018.png"
+  },
+  "Safe Zone": {
+    "id": "15000019",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000019.png"
+  },
+  "Hot Potato": {
+    "id": "15000053",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000053.png"
+  },
+  "Bridge Too Far": {
+    "id": "15000072",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000072.png"
+  },
+  "Pit Stop": {
+    "id": "15000137",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000137.png"
+  },
+  "Plain Text": {
+    "id": "15000933",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000933.png"
+  },
+  "Hot Tubs": {
+    "id": "15001272",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001272.png"
+  },
+  "Printstream": {
+    "id": "15001384",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001384.png"
+  },
+  "On the Lookout": {
+    "id": "15001386",
+    "mode": "Heist",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001386.png"
+  },
+  "Shooting Star": {
+    "id": "15000005",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000005.png"
+  },
+  "Hideout": {
+    "id": "15000022",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000022.png"
+  },
+  "Layer Cake": {
+    "id": "15000082",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000082.png"
+  },
+  "Dry Season": {
+    "id": "15000083",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000083.png"
+  },
+  "No Excuses": {
+    "id": "15000295",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000295.png"
+  },
+  "Don't turn around": {
+    "id": "15000553",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000553.png"
+  },
+  "Side by Side": {
+    "id": "15000554",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000554.png"
+  },
+  "Alchemy": {
+    "id": "15001336",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001336.png"
+  },
+  "Eye of the Beholder": {
+    "id": "15001394",
+    "mode": "Bounty",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001394.png"
+  },
+  "Pinhole Punt": {
+    "id": "15000026",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000026.png"
+  },
+  "Super Beach": {
+    "id": "15000051",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000051.png"
+  },
+  "Double Swoosh": {
+    "id": "15000115",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000115.png"
+  },
+  "Pinball Dreams": {
+    "id": "15000118",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000118.png"
+  },
+  "Center Stage": {
+    "id": "15000132",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000132.png"
+  },
+  "Beach Ball": {
+    "id": "15000143",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000143.png"
+  },
+  "Sunny Soccer": {
+    "id": "15000144",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000144.png"
+  },
+  "Match 1123581321": {
+    "id": "15001054",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001054.png"
+  },
+  "Nutmeg": {
+    "id": "15001168",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001168.png"
+  },
+  "Bustling Business": {
+    "id": "15001270",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001270.png"
+  },
+  "In Demand": {
+    "id": "15001330",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001330.png"
+  },
+  "Passing Through": {
+    "id": "15001379",
+    "mode": "Brawl Ball",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001379.png"
+  },
+  "Open Business": {
+    "id": "15000292",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000292.png"
+  },
+  "Parallel Plays": {
+    "id": "15000293",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000293.png"
+  },
+  "Ring of Fire": {
+    "id": "15000300",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000300.png"
+  },
+  "Open Zone": {
+    "id": "15000527",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000527.png"
+  },
+  "Fishing Bed": {
+    "id": "15000927",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000927.png"
+  },
+  "Abracadabra": {
+    "id": "15001022",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001022.png"
+  },
+  "Playmaker": {
+    "id": "15001057",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001057.png"
+  },
+  "Sectioned": {
+    "id": "15001382",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001382.png"
+  },
+  "Sunken harbor": {
+    "id": "15001383",
+    "mode": "Hot Zone",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001383.png"
+  },
+  "Goldarm Gulch": {
+    "id": "15000367",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000367.png"
+  },
+  "Belle's Rock": {
+    "id": "15000368",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000368.png"
+  },
+  "Deep End": {
+    "id": "15000429",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000429.png"
+  },
+  "Flaring Phoenix": {
+    "id": "15000440",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000440.png"
+  },
+  "Out in the Open": {
+    "id": "15000548",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000548.png"
+  },
+  "New Horizons": {
+    "id": "15000703",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000703.png"
+  },
+  "Streets with No Name": {
+    "id": "15001019",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001019.png"
+  },
+  "Think Ahead": {
+    "id": "15001058",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001058.png"
+  },
+  "Chivalry": {
+    "id": "15001127",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001127.png"
+  },
+  "Opening Move": {
+    "id": "15001210",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001210.png"
+  },
+  "Pincer Movement": {
+    "id": "15001392",
+    "mode": "Knockout",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001392.png"
+  },
+  "Spiraling Out": {
+    "id": "15001021",
+    "mode": null,
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001021.png"
+  },
+  "Gargoyle RT": {
+    "id": "15001078",
+    "mode": null,
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001078.png"
+  },
+  "Reversal": {
+    "id": "15000385",
+    "mode": "Basket Brawl",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000385.png"
+  },
+  "Alley Oop": {
+    "id": "15000388",
+    "mode": "Basket Brawl",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000388.png"
+  },
+  "Slam Dunk": {
+    "id": "15000389",
+    "mode": "Basket Brawl",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000389.png"
+  },
+  "Pocket Pass": {
+    "id": "15000386",
+    "mode": null,
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000386.png"
+  },
+  "Super Center": {
+    "id": "15000850",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000850.png"
+  },
+  "Slippery Slap": {
+    "id": "15000851",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000851.png"
+  },
+  "Cool Box": {
+    "id": "15000854",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000854.png"
+  },
+  "Starr Garden": {
+    "id": "15000855",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000855.png"
+  },
+  "Snowcone Square": {
+    "id": "15000925",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15000925.png"
+  },
+  "Massive Meltdown": {
+    "id": "15001034",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001034.png"
+  },
+  "Frostbite Rink": {
+    "id": "15001035",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001035.png"
+  },
+  "Cold Snap": {
+    "id": "15001041",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001041.png"
+  },
+  "H is for Holiday": {
+    "id": "15001177",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001177.png"
+  },
+  "Hyperspace": {
+    "id": "15001178",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001178.png"
+  },
+  "Tip Toe": {
+    "id": "15001221",
+    "mode": "Brawl Hockey",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/15001221.png"
+  }
+}

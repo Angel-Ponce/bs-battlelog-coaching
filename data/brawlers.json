@@ -1,0 +1,446 @@
+{
+  "8-BIT": {
+    "id": "16000027",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000027.png"
+  },
+  "ALLI": {
+    "id": "16000095",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000095.png"
+  },
+  "AMBER": {
+    "id": "16000040",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000040.png"
+  },
+  "ANGELO": {
+    "id": "16000079",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borders/16000079.png"
+  },
+  "ASH": {
+    "id": "16000051",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000051.png"
+  },
+  "BARLEY": {
+    "id": "16000006",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000006.png"
+  },
+  "BEA": {
+    "id": "16000029",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000029.png"
+  },
+  "BELLE": {
+    "id": "16000046",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000046.png"
+  },
+  "BERRY": {
+    "id": "16000082",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000082.png"
+  },
+  "BIBI": {
+    "id": "16000026",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000026.png"
+  },
+  "BO": {
+    "id": "16000014",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000014.png"
+  },
+  "BOLT": {
+    "id": "16000106",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000106.png"
+  },
+  "BONNIE": {
+    "id": "16000058",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000058.png"
+  },
+  "BROCK": {
+    "id": "16000003",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000003.png"
+  },
+  "BULL": {
+    "id": "16000002",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000002.png"
+  },
+  "BUSTER": {
+    "id": "16000062",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000062.png"
+  },
+  "BUZZ": {
+    "id": "16000049",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000049.png"
+  },
+  "BYRON": {
+    "id": "16000042",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000042.png"
+  },
+  "CARL": {
+    "id": "16000025",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000025.png"
+  },
+  "CHARLIE": {
+    "id": "16000074",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000074.png"
+  },
+  "CHESTER": {
+    "id": "16000063",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000063.png"
+  },
+  "CHUCK": {
+    "id": "16000073",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000073.png"
+  },
+  "CLANCY": {
+    "id": "16000083",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000083.png"
+  },
+  "COLETTE": {
+    "id": "16000039",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000039.png"
+  },
+  "COLT": {
+    "id": "16000001",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000001.png"
+  },
+  "CORDELIUS": {
+    "id": "16000070",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000070.png"
+  },
+  "COSMO": {
+    "id": "16000109",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000109.png"
+  },
+  "CROW": {
+    "id": "16000012",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000012.png"
+  },
+  "DAMIAN": {
+    "id": "16000104",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000104.png"
+  },
+  "DARRYL": {
+    "id": "16000018",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000018.png"
+  },
+  "DOUG": {
+    "id": "16000071",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000071.png"
+  },
+  "DRACO": {
+    "id": "16000080",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000080.png"
+  },
+  "DYNAMIKE": {
+    "id": "16000009",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000009.png"
+  },
+  "EDGAR": {
+    "id": "16000043",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000043.png"
+  },
+  "EL PRIMO": {
+    "id": "16000010",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000010.png"
+  },
+  "EMZ": {
+    "id": "16000030",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000030.png"
+  },
+  "EVE": {
+    "id": "16000056",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000056.png"
+  },
+  "FANG": {
+    "id": "16000054",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000054.png"
+  },
+  "FINX": {
+    "id": "16000092",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000092.png"
+  },
+  "FRANK": {
+    "id": "16000020",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000020.png"
+  },
+  "GALE": {
+    "id": "16000035",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000035.png"
+  },
+  "GENE": {
+    "id": "16000021",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000021.png"
+  },
+  "GIGI": {
+    "id": "16000100",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000100.png"
+  },
+  "GLOWY": {
+    "id": "16000101",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000101.png"
+  },
+  "GRAY": {
+    "id": "16000064",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000064.png"
+  },
+  "GRIFF": {
+    "id": "16000050",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000050.png"
+  },
+  "GROM": {
+    "id": "16000048",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000048.png"
+  },
+  "GUS": {
+    "id": "16000061",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000061.png"
+  },
+  "HANK": {
+    "id": "16000069",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000069.png"
+  },
+  "JACKY": {
+    "id": "16000034",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000034.png"
+  },
+  "JAE-YONG": {
+    "id": "16000093",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000093.png"
+  },
+  "JANET": {
+    "id": "16000057",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000057.png"
+  },
+  "JESSIE": {
+    "id": "16000007",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000007.png"
+  },
+  "JUJU": {
+    "id": "16000087",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000087.png"
+  },
+  "KAZE": {
+    "id": "16000094",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000094.png"
+  },
+  "KENJI": {
+    "id": "16000085",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000085.png"
+  },
+  "KIT": {
+    "id": "16000076",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000076.png"
+  },
+  "LARRY & LAWRIE": {
+    "id": "16000077",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000077.png"
+  },
+  "LEON": {
+    "id": "16000023",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000023.png"
+  },
+  "LILY": {
+    "id": "16000081",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000081.png"
+  },
+  "LOLA": {
+    "id": "16000053",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000053.png"
+  },
+  "LOU": {
+    "id": "16000041",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000041.png"
+  },
+  "LUMI": {
+    "id": "16000091",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000091.png"
+  },
+  "MAISIE": {
+    "id": "16000068",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000068.png"
+  },
+  "MANDY": {
+    "id": "16000065",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000065.png"
+  },
+  "MAX": {
+    "id": "16000032",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000032.png"
+  },
+  "MEEPLE": {
+    "id": "16000089",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000089.png"
+  },
+  "MEG": {
+    "id": "16000052",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000052.png"
+  },
+  "MELODIE": {
+    "id": "16000078",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000078.png"
+  },
+  "MICO": {
+    "id": "16000075",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000075.png"
+  },
+  "MINA": {
+    "id": "16000097",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000097.png"
+  },
+  "MOE": {
+    "id": "16000084",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000084.png"
+  },
+  "MORTIS": {
+    "id": "16000011",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000011.png"
+  },
+  "MR. P": {
+    "id": "16000031",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000031.png"
+  },
+  "NAJIA": {
+    "id": "16000103",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000103.png"
+  },
+  "NANI": {
+    "id": "16000036",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000036.png"
+  },
+  "NITA": {
+    "id": "16000008",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000008.png"
+  },
+  "NORI": {
+    "id": "16000107",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000107.png"
+  },
+  "OLLIE": {
+    "id": "16000090",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000090.png"
+  },
+  "OTIS": {
+    "id": "16000059",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000059.png"
+  },
+  "PAM": {
+    "id": "16000016",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000016.png"
+  },
+  "PEARL": {
+    "id": "16000072",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000072.png"
+  },
+  "PENNY": {
+    "id": "16000019",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000019.png"
+  },
+  "PIERCE": {
+    "id": "16000099",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000099.png"
+  },
+  "PIPER": {
+    "id": "16000015",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000015.png"
+  },
+  "POCO": {
+    "id": "16000013",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000013.png"
+  },
+  "R-T": {
+    "id": "16000066",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000066.png"
+  },
+  "REY": {
+    "id": "16000112",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000112.png"
+  },
+  "RICO": {
+    "id": "16000004",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000004.png"
+  },
+  "ROSA": {
+    "id": "16000024",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000024.png"
+  },
+  "RUBY": {
+    "id": "16000113",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000113.png"
+  },
+  "RUFFS": {
+    "id": "16000044",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000044.png"
+  },
+  "SAM": {
+    "id": "16000060",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000060.png"
+  },
+  "SANDY": {
+    "id": "16000028",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000028.png"
+  },
+  "SHADE": {
+    "id": "16000086",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000086.png"
+  },
+  "SHELLY": {
+    "id": "16000000",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000000.png"
+  },
+  "SIRIUS": {
+    "id": "16000102",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000102.png"
+  },
+  "SPIKE": {
+    "id": "16000005",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borders/16000005.png"
+  },
+  "SPROUT": {
+    "id": "16000037",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000037.png"
+  },
+  "SQUEAK": {
+    "id": "16000047",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borders/16000047.png"
+  },
+  "STARR NOVA": {
+    "id": "16000105",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000105.png"
+  },
+  "STU": {
+    "id": "16000045",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000045.png"
+  },
+  "SURGE": {
+    "id": "16000038",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000038.png"
+  },
+  "TARA": {
+    "id": "16000017",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000017.png"
+  },
+  "THUNDER FROGS": {
+    "id": "16000111",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000111.png"
+  },
+  "TICK": {
+    "id": "16000022",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000022.png"
+  },
+  "TRUNK": {
+    "id": "16000096",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000096.png"
+  },
+  "VINCE": {
+    "id": "16000110",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000110.png"
+  },
+  "WENDY": {
+    "id": "16000108",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000108.png"
+  },
+  "WILLOW": {
+    "id": "16000067",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000067.png"
+  },
+  "ZIGGY": {
+    "id": "16000098",
+    "image": "https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000098.png"
+  }
+}
