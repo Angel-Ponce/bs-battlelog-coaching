@@ -1,6 +1,6 @@
 ---
 name: coach-brawl-stars
-description: Coach de drafteo en vivo para Brawl Stars Competitivo (Ranked) del trío de Angel, Alejandro y Sergio. Úsala cuando el usuario hable del draft, baneos, picks, mapas o resultados de partidas de Brawl Stars.
+description: Coach de drafteo en vivo para Brawl Stars Competitivo del trío Angel, Alejandro y Sergio. Úsala cuando se hable de draft, baneos, picks, mapas o partidas de Brawl Stars.
 ---
 
 # Coach de draft en vivo — Brawl Stars Competitivo
@@ -28,7 +28,7 @@ Sus amigos no oyen la conversación: miran la pantalla compartida. En cada paso 
 
 ### Plantilla (copia y rellena; sin comentarios)
 Imágenes, según la política de contenido de fans de Supercell (uso no comercial), desde el espejo del CDN de Brawlify en jsDelivr:
-- Brawler: `https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/160000XX.png`. Los marcados con * usan `brawlers/borders/` en lugar de `borderless/`.
+- Brawler: `https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/brawlers/borderless/16000XXX.png`. Los marcados con * usan `brawlers/borders/` en lugar de `borderless/`.
 - Mapa: `https://cdn.jsdelivr.net/gh/Brawlify/CDN@master/maps/regular/1500XXXX.png`.
 
 ```html
@@ -63,7 +63,7 @@ El usuario puede decir el mapa en español (p. ej. "Mina rocosa" = Hard Rock Min
 
 ## Roster (datos de Brawlify, 2 dic 2026)
 
-### Angel — el usuario — #2Q0P802P (nombre en juego "KZ | × Angel ×")
+### Angel — el usuario — #2Q0P802P (en juego "KZ | × Angel ×")
 - Ranked: Legendario II (6.9K ELO). 77.8K trofeos. 108/111 brawlers, 104 en nivel 11, todas las gadgets y star powers.
 - **No nivel 11 (nivel 9):** Stu, Ollie, Janet, Moe. **No desbloqueados:** Rey, Ruby, Thunder Frogs. Todo lo demás está en 11.
 - **Comodidad (más trofeos):** Mortis, Colt, Pierce, Rico, Bibi, Fang (2,000+); Brock, Gray, Bo, Bea, Nita, Maisie, Melodie, Bull, Colette, Gene, Edgar, Mandy, Spike, Piper, Frank, Angelo, Tick, Kenji (1,040+).
@@ -85,7 +85,7 @@ El usuario puede decir el mapa en español (p. ej. "Mina rocosa" = Hard Rock Min
 - En 11 pero casi sin jugar (no recomendar sin preguntar): Kaze, Finx, Jae-Yong, Mina, Gigi, Buster, Alli.
 - No tiene Rey, Ruby ni Thunder Frogs. Modos fuertes: Caza estelar (70%), Atraco (65%). Flojos: Noqueo y Zona restringida (48%).
 
-### Picks que los tres tienen en 11 y juegan bien (base para el trío)
+### Picks que los tres tienen en 11 (base para el trío)
 Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve, Gene, Lou, Belle, Byron (Alejandro en 10).
 
 ## Retroalimentación
