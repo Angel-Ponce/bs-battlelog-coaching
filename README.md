@@ -12,7 +12,7 @@ Registro de partidas de Brawl Stars Competitivo y fuente oficial del coach de dr
 ## Flujo
 
 1. Al terminar una partida se manda el screenshot de estadísticas finales → se anota en la memoria de Claude (funciona en cualquier chat, incluso por voz).
-2. Con "respalda las partidas" las entradas pendientes de la memoria se pasan a `partidas/` (y las capturas a `capturas/` si están disponibles como archivo).
+2. Justo después de cada partida (y también con "respalda las partidas") las entradas pendientes de la memoria se pasan a `partidas/` (y las capturas a `capturas/` si están disponibles como archivo).
 3. Con "actualiza la skill" se resumen las lecciones en `lecciones.md` y en `skill/SKILL.md`, y se refresca el roster desde Brawlify.
 
 ## Formato de una entrada

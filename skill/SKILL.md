@@ -54,23 +54,24 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 
 - **Una partida se guarda solo cuando el usuario manda un screenshot de la pantalla de estadísticas final.** Sin screenshot no se registra nada: si dice "ganamos" o "anota la partida" sin imagen, pídele la captura en una frase.
 - Con el screenshot: lee de la imagen el resultado (victoria/derrota), el modo y mapa si aparecen, los brawlers de ambos equipos, quién fue Star Player y los números que se vean (kills, daño, etc.). Lo que no se vea en la imagen (mapa, baneos, lección) tómalo de lo dicho en el draft de esa partida o pregúntalo en una sola frase.
-- Guarda la entrada al instante en la memoria, archivo `/areas/brawl-stars-partidas.md`, en la sección "Pendientes de respaldo", con el formato de abajo. Confirma en pocas palabras ("Guardada: derrota en Hard Rock Mine").
+- Guarda la entrada al instante en la memoria, archivo `/areas/brawl-stars-partidas.md`, en la sección "Pendientes de respaldo", con el formato de abajo.
+- **Respaldo automático, sin que el usuario lo pida:** justo después de guardar en memoria, intenta respaldar en GitHub todas las pendientes (pasos de "Respaldo en GitHub"). Confirma en pocas palabras: "Guardada y respaldada: derrota en Hard Rock Mine", o "Guardada; el respaldo queda pendiente" si no se pudo.
 - No interrumpas un draft para esto: se hace al terminar la partida.
 
 ### Dónde vive la información
 - **Memoria** (`/areas/brawl-stars-partidas.md`): registro rápido; funciona en cualquier chat, incluso por voz.
-- **GitHub, copia oficial**: repositorio privado `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching).
+- **GitHub, copia oficial**: repositorio `Angel-Ponce/bs-battlelog-coaching` (https://github.com/Angel-Ponce/bs-battlelog-coaching).
   - `partidas/AAAA-MM.md`: una entrada por partida.
   - `capturas/AAAA-MM-DD_HHMM.png`: screenshots.
   - `lecciones.md`: lecciones resumidas.
   - `skill/SKILL.md`: versión oficial de esta skill.
 
-### "Respalda las partidas"
+### Respaldo en GitHub (automático; también con "respalda las partidas")
 1. Lee las pendientes de la memoria.
 2. Agrégalas a `partidas/AAAA-MM.md` del repo; si la imagen está disponible como archivo en la sesión, súbela a `capturas/`.
 3. Haz commit y push a `main`.
 4. Ya en GitHub, en la memoria reemplaza las pendientes por una línea "Respaldadas hasta <fecha>", para que no crezca.
-5. Si en este chat no hay acceso a GitHub (p. ej. un chat rápido de voz), dilo en una frase: las partidas siguen seguras en la memoria hasta el próximo respaldo.
+5. Si en este chat no hay acceso a GitHub o el push falla, no insistas ni interrumpas: las pendientes siguen en la memoria y se reintentan solas en la próxima partida o al empezar la próxima sesión.
 
 ### "Actualiza la skill"
 1. Resume las lecciones de `partidas/` en `lecciones.md` y en la sección de abajo.
@@ -79,7 +80,8 @@ Colt, Rico, Tara, Dynamike, Jessie, Bo, Piper, Gale, Emz, Surge, Amber, Max, Eve
 4. Propón la skill actualizada al usuario para que la guarde.
 
 ### Al empezar una sesión
-- Lee las pendientes en memoria y, si hay acceso, `lecciones.md` del repo, y aplica esas lecciones (p. ej. picks que les fallan en cierto mapa).
+- Si hay pendientes en memoria y hay acceso a GitHub, respáldalas primero sin preguntar.
+- Lee `lecciones.md` del repo, y aplica esas lecciones (p. ej. picks que les fallan en cierto mapa).
 
 ### Formato de una entrada
 ```
